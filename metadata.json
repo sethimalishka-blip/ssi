@@ -1,0 +1,6 @@
+{
+  "name": "AC Maintenance Reminder",
+  "description": "Smart AC maintenance tracker and scheduler to protect your indoor climate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
